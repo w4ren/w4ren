@@ -23,12 +23,12 @@ My research focuses on **physically grounded generative models of 3D human movem
 - **NumMotion: Precise Numerical Control for 3D Human Motion Generation**  
   **Wenhao Ren**, Nicholas King, Vibhu Singh, Andrew McCulloch, Rose Yu  
   *Stanford Wu Tsai Human Performance Alliance (WTHPA) Research Symposium, Nov. 2026; under review at L4DC 2027*  
-  **[[Paper PDF]](https://raw.githubusercontent.com/w4ren/NumMotion/main/NumMotion_Paper.pdf)** · [[GitHub PDF Viewer]](https://github.com/w4ren/NumMotion/blob/main/NumMotion_Paper.pdf) · [[WTHPA Abstract & Poster]](https://humanperformancealliance.org/symposium2026/posters-d1h/#D1H-P42) · [[Repository]](https://github.com/w4ren/NumMotion)
+  **[[Paper PDF]](https://raw.githubusercontent.com/w4ren/NumMotion/main/NumMotion_Paper.pdf)** · [[GitHub PDF Viewer]](https://github.com/w4ren/NumMotion/blob/main/NumMotion_Paper.pdf) · [[WTHPA Abstract]](https://humanperformancealliance.org/symposium2026/posters-d1h/#D1H-P42) · [[Repository]](https://github.com/w4ren/NumMotion)
 
 - **SINDyffuse: Sparse Biomechanical Guidance for Human Motion Generation**  
   Nicholas C. King, **Wenhao Ren**, Vibhu Singh, Andrew McCulloch, Rose Yu  
   *Stanford Wu Tsai Human Performance Alliance (WTHPA) Research Symposium, Nov. 2026; manuscript in preparation*  
-  [[WTHPA Abstract & Poster]](https://humanperformancealliance.org/symposium2026/posters-d1h/#D1H-P71D)
+  [[WTHPA Abstract]](https://humanperformancealliance.org/symposium2026/posters-d1h/#D1H-P71D)
 
 - **Neuromuscular Organization and Geometry of Facial Motor Control**  
   Satvik Mojnidar, Diana Naglič, Linghua Zhang, Rubin Zhao, Kyle Daruwalla, Erika Drisko, Megan Black, **Wenhao Ren**, Elisabeth Chai, Zainab Ahmad, Stephen D. Shea, Mitra J. Hartmann, Xun Helen Hou  
