@@ -1,8 +1,8 @@
 ## Wenhao Ren
 
-Undergraduate Researcher at **UC San Diego** (*B.S. in Bioengineering: Bioinformatics*; *Mathematics–Computer Science* coursework) · `w4ren@ucsd.edu`
+Undergraduate Researcher at **UC San Diego** (*B.S. in Bioengineering: Bioinformatics*; *Mathematics–Computer Science* (Pending) · `w4ren@ucsd.edu`
 
-My research focuses on **physically grounded generative models of 3D human movement** (advised by Prof. Rose Yu and Prof. Andrew McCulloch at UC San Diego) and **statistically reliable machine learning for clinical decision support and survival analysis** (advised by Dr. Igor Shuryak at Columbia University Irving Medical Center).
+My research focuses on **physically grounded generative models of 3D human movement** (advised by Prof. Rose Yu and Prof. Andrew McCulloch at UC San Diego) and ** reliable machine learning for clinical decision support and survival analysis** (advised by Dr. Igor Shuryak at Columbia University Irving Medical Center).
 
 ---
 
