@@ -15,7 +15,7 @@ My research focuses on **physically grounded generative models of 3D human movem
 
 - **Auditing and Enforcing Calendar-Shift Invariance in Clinical Prediction Models**  
   **Wenhao Ren**\*, Everest Yang\*, Valarie Tran, Igor Shuryak  
-  ***ML4H 2026** Findings Track; NeurIPS 2026 Workshops (TAE, WMHS, FMTS); under review at TMLR*  
+  ***ML4H 2026** Findings Track; NeurIPS 2026 Workshops (TAE, WMHS, FMTS); 
   [[Paper PDF]](https://openreview.net/pdf?id=eyJxhgCwt1) · [[Code]](https://github.com/w4ren/Auditing-and-Enforcing-Calendar-Shift-Invariance-in-Clinical-Prediction-Models)
 
 ### Preprints, Symposia & Abstracts
